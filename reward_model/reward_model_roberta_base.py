@@ -32,9 +32,7 @@ def batched_generate_fn(questions, num=2, max_new_tokens=256):
         f"Solve the following problem step by step. Then write your final answer inside <answer>...</answer> tags.\n\n{q}"
         for q in questions
     ]
-    # prompts = [
-    #     f"Solve the following problem step by step. Then write your final answer inside <answer>...</answer> tags."
-    # ]
+
     results = generator(
         prompts,
         do_sample=True,
@@ -70,7 +68,6 @@ def make_pairwise_dataset_batched_fixed_gt(gsm_dataset, num_completions_per_prom
 
         gt_answer_tagged = f"<answer>{gt_answer}</answer>"
         chosen = answer_text + "\nThe answer is: " + gt_answer_tagged
-        # chosen = answer_text + gt_answer_tagged
 
         for rejected in wrong_completions:
             pairwise_data.append({
