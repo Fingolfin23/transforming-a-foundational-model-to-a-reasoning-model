@@ -1,5 +1,14 @@
 # Transforming a foundational model to a reasoning model
 
+*TUM Advanced Seminar – Summer Semester 2025 (SS25)*
+
+## Team members
+
+- **Yanxing Chen**  <a href="mailto:yanxing.chen@tum.de">yanxing.chen@tum.de</a>  
+- **Yen-Lin Lin**  <a href="mailto:yenlin.lin@@tum.de">yenlin.lin@@tum.de</a>  
+- **Cristian Cárdenas**  <a href="mailto:cristian.cardenas01@alumnos.uach.cl">cristian.cardenas01@alumnos.uach.cl</a>  
+
+
 
 
 ## Getting started
